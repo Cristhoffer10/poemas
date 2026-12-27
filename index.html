@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>El Último Poeta</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Grenze+Gotisch:wght@400;500;600&family=Instrument+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=11">
+  <script>
+    // Aplica el tema antes de pintar para evitar parpadeo
+    const t = localStorage.getItem("tema");
+    if (t) document.documentElement.dataset.tema = t;
+  </script>
+</head>
+<body>
+  <a class="saltar" href="#principal">Ir al contenido</a>
+  <header class="barra">
+    <a href="#/" class="marca" id="marca"></a>
+    <nav>
+      <a href="#/">Poemas</a>
+      <a href="#/sobre-mi">Sobre mí</a>
+      <a href="#/escribir" class="btn btn-tinta">Escribir</a>
+      <button class="btn-icono" id="tema" aria-label="Cambiar tema claro u oscuro" title="Cambiar tema">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+    </nav>
+  </header>
+
+  <main id="principal" tabindex="-1"></main>
+
+  <footer class="pie">
+    <p id="pie-texto"></p>
+  </footer>
+
+  <div class="aviso" id="aviso" role="status" aria-live="polite"></div>
+
+  <script src="datos.js?v=11"></script>
+  <script src="poemas.js?v=11"></script>
+  <script src="app.js?v=11"></script>
+</body>
+</html>
